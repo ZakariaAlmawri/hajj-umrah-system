@@ -1,0 +1,20 @@
+# Node.js
+node_modules/
+dist/
+.env
+
+# Python / Flask
+venv/
+__pycache__/
+*.pyc
+hajj_umrah_backend/venv/
+hajj_umrah_backend/.env
+hajj_umrah_backend/instance/
+hajj-umrah-system/dist
+hajj-umrah-system/node_modules
+hajj-umrah-system/.env
+
+
+# OS Files
+.DS_Store
+Thumbs.db
